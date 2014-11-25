@@ -1,6 +1,9 @@
 ## Setup
 
-First and foremost, make sure to **clone the repo**.
+## Clone the repo
+
+1. Make sure to clone the repo, `git clone https://github.com/abhardwaj/datahub.git`
+2. Navigate into the the repo, `cd datahub`
 
 ### PostgreSQL
 
@@ -9,7 +12,7 @@ DataHub is built on the [PostgreSQL](http://www.postgresql.org/) database.
 1. Install Postgres and create a user called `postgres`. See [here](https://wiki.postgresql.org/wiki/First_steps) for step-by-step instructions.
 2. When the Postgres server is running, open the Postgres shell `psql -U postgres`
 3. Create a database for DataHub, `CREATE DATABASE datahub;`
-
+4. Quit the shell with `\q`
 
 ### (Optional) Create a `virtualenv`
 
@@ -25,22 +28,21 @@ When you are finished with the virtual environment, run `deactivate` to close it
 
 Installing the dependencies for DataHub is easy using the [`pip`](https://pypi.python.org/pypi/pip) package manager.
 
-1. Navigate to the directory containing `requirements.txt`
-2. Install the dependencies with `pip install -r requirements.txt`
+1. Install the dependencies with `pip install -r requirements.txt`
 
 ### Setup server and data models
 
-1. Setup the server environment, `source setup_server_env.sh`
-2. Sync with the database, `python manage.py syncdb`
-3. Migrate the data models, `python manage.py migrate inventory`
+1. Setup the server environment, `source src/setup_server_env.sh`
+2. Sync with the database, `python src/manage.py syncdb`
+3. Migrate the data models, `python src/manage.py migrate inventory`
 
 ### Install Berkeley DB bindings
 
-1. I haven't written this yet, so for now, please comment out `import bsddb` from `apps/dbwipes/summary.py`
+1. I haven't written this yet, so for now, please comment out `import bsddb` from `src/apps/dbwipes/summary.py`
 
 ### Run server
 
-1. Run the server, `python manage.py runserver`
+1. Run the server, `python src/manage.py runserver`
 2. Navigate to [localhost:8000](http://localhost:8000)
 
 **NOTE:** If the server complains that a module is missing, you may need to run `pip install -r requirements.txt` again.
