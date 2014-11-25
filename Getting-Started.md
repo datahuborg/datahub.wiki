@@ -16,7 +16,7 @@ DataHub is built on the [PostgreSQL](http://www.postgresql.org/) database.
 
 ### (Optional) Create a `virtualenv`
 
-It's useful to install them in a virtual environment so they are isolated from other packages in your system. To do this, use [`virtualenv`](http://virtualenv.readthedocs.org/en/latest/).
+It's useful to install python dependencies in a virtual environment so they are isolated from other python packages in your system. To do this, use [`virtualenv`](http://virtualenv.readthedocs.org/en/latest/).
 
 1. Install virtualenv with pip, `pip install virtualenv`
 2. Create a virtual environment (called `venv`) within the datahub directory, `virtualenv venv`
