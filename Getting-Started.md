@@ -8,7 +8,7 @@ DataHub is built on the [PostgreSQL](http://www.postgresql.org/) database.
 
 1. Install Postgres and create a user called `postgres`. See [here](https://wiki.postgresql.org/wiki/First_steps) for step-by-step instructions.
 2. When the Postgres server is running, open the Postgres shell `psql -U postgres`
-3. Create a database for DataHub, `CREATE DATABASE datahub`
+3. Create a database for DataHub, `CREATE DATABASE datahub;`
 
 
 ### (Optional) Create a `virtualenv`
