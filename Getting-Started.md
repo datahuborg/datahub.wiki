@@ -45,4 +45,4 @@ Installing the dependencies for DataHub is easy using the [`pip`](https://pypi.p
 1. Run the server, `python src/manage.py runserver`
 2. Navigate to [localhost:8000](http://localhost:8000)
 
-**NOTE:** If the server complains that a module is missing, you may need to run `pip install -r requirements.txt` again.
+**NOTE:** If the server complains that a module is missing, you may need to run `pip install -r requirements.txt` again. Then redo the two steps above (i.e. `python src/manage.py runserver` and navigate to [localhost:8000](http://localhost:8000))
