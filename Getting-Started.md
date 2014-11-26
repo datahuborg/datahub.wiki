@@ -14,6 +14,13 @@ DataHub is built on the [PostgreSQL](http://www.postgresql.org/) database.
 3. Create a database for DataHub, `CREATE DATABASE datahub;`
 4. Quit the shell with `\q`
 
+### Create `user_data` directory
+
+1. Navigate to the root directory, `cd /`
+2. Create the `user_data` directory as root user, `sudo mkdir user_data`
+
+We realize that this is not the best location for the `user_data` directory. In future commits, we'll make this option configurable and perhaps default to a different location.
+
 ### (Optional) Create a `virtualenv`
 
 It's useful to install python dependencies in a virtual environment so they are isolated from other python packages in your system. To do this, use [`virtualenv`](http://virtualenv.readthedocs.org/en/latest/).
