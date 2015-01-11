@@ -39,7 +39,7 @@ Installing the dependencies for DataHub is easy using the [`pip`](https://pypi.p
 
 ### Setup server and data models
 
-1. Setup the server environment, `source src/setup_server_env.sh`
+1. Setup the server environment, `source src/setup.sh`
 2. Sync with the database, `python src/manage.py syncdb`
 3. Migrate the data models, `python src/manage.py migrate inventory`
 
