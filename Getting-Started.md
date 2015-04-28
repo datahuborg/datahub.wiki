@@ -21,7 +21,7 @@ DataHub is built on the [PostgreSQL](http://www.postgresql.org/) database.
 
 We realize that this is not the best location for the `user_data` directory. In future commits, we'll make this option configurable and perhaps default to a different location.
 
-### (Optional) Create a `virtualenv`
+### Create a `virtualenv`
 
 It's useful to install python dependencies in a virtual environment so they are isolated from other python packages in your system. To do this, use [`virtualenv`](http://virtualenv.readthedocs.org/en/latest/).
 
@@ -39,9 +39,10 @@ Installing the dependencies for DataHub is easy using the [`pip`](https://pypi.p
 
 ### Setup server and data models
 
-1. Setup the server environment, `source src/setup.sh`
-2. Sync with the database, `python src/manage.py syncdb`
-3. Migrate the data models, `python src/manage.py migrate inventory`
+1. Update `src/settings.py` with your postgres username and password.
+2. Setup the server environment, `source src/setup.sh`
+3. Sync with the database, `python src/manage.py syncdb`
+4. Migrate the data models, `python src/manage.py migrate inventory`
 
 ### Install Berkeley DB bindings
 
